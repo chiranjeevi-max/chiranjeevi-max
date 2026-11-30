@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="166" viewBox="600 0 600 166" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn, Chiranjeevi Uddanti</title>
+  <defs>
+    <linearGradient id="frame" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="166">
+      <stop stop-color="#201c3e"/>
+      <stop offset=".5" stop-color="#101b27"/>
+      <stop offset="1" stop-color="#174034"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="164" rx="19"
+    fill="url(#frame)" stroke="#73b5a6" stroke-opacity=".65" stroke-width="2"/>
+  <rect x="24" y="21" width="1152" height="124" rx="20"
+    fill="#0e1521" fill-opacity=".27" stroke="#92cbbe" stroke-opacity=".27"/>
+  <rect x="651" y="37" width="498" height="92" rx="46"
+    fill="#111923" fill-opacity=".88" stroke="#87d6c2" stroke-opacity=".72" stroke-width="2"/>
+  <circle cx="706" cy="83" r="23" fill="#2b4846"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="706" y="91" text-anchor="middle" font-size="24" font-weight="700" fill="#cbf7ea">in</text>
+    <text x="749" y="72" font-size="22" font-weight="650" fill="#a7d5ca">LinkedIn</text>
+    <text x="748" y="106" font-size="34" font-weight="700" fill="#edfff9">Chiranjeevi Uddanti</text>
+  </g>
+  <path d="m1101 93 18-18m-15 0h15v15" fill="none"
+    stroke="#a7d5ca" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+</svg>

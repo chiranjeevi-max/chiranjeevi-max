@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="76" viewBox="0 0 560 76" role="img" aria-labelledby="title">
+  <title id="title">What I care about</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#3e2f60"/>
+      <stop offset=".54" stop-color="#1c243e"/>
+      <stop offset="1" stop-color="#17453e"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="1" y2=".25">
+      <stop stop-color="#c0a4fa"/>
+      <stop offset=".58" stop-color="#555c8d"/>
+      <stop offset="1" stop-color="#87efcf"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e9e1ff" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#e9e1ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="558" height="74" rx="29" fill="url(#base)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M32 5H528a25 25 0 0 1 25 25v2C388 45 178 25 7 39v-9A25 25 0 0 1 32 5Z" fill="url(#sheen)"/>
+  <path d="M37 8h106m274 60h106" fill="none" stroke="#d4fff1" stroke-opacity=".46" stroke-width="2" stroke-linecap="round"/>
+  <text x="280" y="49" text-anchor="middle" fill="#f4fffb"
+    font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="650">What I care about</text>
+</svg>

@@ -1,85 +1,72 @@
+<h1 align="center">
+  <img src="assets/neon-header.svg" width="100%" alt="hi, I’m Chiranjeevi Uddanti" />
+</h1>
+
 <p align="center">
-  <img src="assets/localhost-cafe.png" width="100%" alt="Localhost café with a cat at a laptop, a warm mug, and a starry window." />
+  <picture><img src="assets/intro-aviz.svg" width="280" height="38" alt="Right now" /></picture>
 </p>
 
-<h1 align="center">hi, I’m Chiranjeevi Uddanti</h1>
-
-<p align="center"><sub>ฅ^•ﻌ•^ฅ</sub></p>
+<p align="center">
+  <strong>Senior Software Engineer at Aviz Networks</strong><br />
+  Working on <a href="https://sonicfoundation.dev/about/">SONiC</a> and <a href="https://aviznetworks.com/products/ai-factory">AI Factory infrastructure</a>.
+</p>
 
 <p align="center">
-  <strong>AI product builder · aspiring Product Manager</strong><br />
+  <picture><img src="assets/intro-product.svg" width="280" height="38" alt="What I care about" /></picture>
+</p>
+
+<p align="center">
+  <strong>AI product builder</strong> · Aspiring Product Manager<br />
   I want to build things that earn a place in someone’s day,<br />
-  with security and privacy in mind.
+  with security and privacy in mind.<br />
+  <a href="#lets-connect">Connect ↓</a>
 </p>
 
-<p align="center">
-  Senior Software Engineer at Aviz Networks<br />
-  Currently working on <a href="https://sonicfoundation.dev/about/">SONiC</a>, an open-source network OS,<br />
-  and <a href="https://aviznetworks.com/products/ai-factory">AI Factory infrastructure</a>.
-</p>
-
-<p align="center">
-  <a href="https://github.com/chiranjeevi-max?tab=repositories">browse the shelves</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/chiranjeevi-u/">LinkedIn</a>
-</p>
-
-## ☕ on the workbench
+## Selected work
 
 ### [SlabBase](https://github.com/chiranjeevi-max/slabbase)
 
-A macOS database and form studio for linked records, custom forms, and printable reports. In development.
+A macOS database and form studio for linked records, custom forms, and printable reports. Each workspace is an ordinary SQLite file you can open outside the app.
 
-> 🧾 **behind the build**<br />
-> **The friction:** keeping related records in separate spreadsheets.<br />
-> **The idea:** bring tables, forms, and reports into one local workspace.<br />
-> **The detail:** each workspace is an ordinary SQLite file you can open outside the app.
+*In development* · `Rust` · `SQLite` · `Tauri` · `React`
 
-`Rust` · `SQLite` · `Tauri` · `React`
+![SlabBase’s Clients table beside a record inspector with linked projects.](assets/slabbase-table-inspector.png)
 
 ### [Packetfin](https://github.com/chiranjeevi-max/packetfin)
 
-A Rust command-line analyzer built to inspect untrusted packet captures. In development.
+A command-line analyzer for untrusted packet captures with separate memory budgets for packet reassembly, statistics, and two-pass analysis.
 
-> 🧾 **behind the build**<br />
-> **The friction:** finding the packets that explain a network problem.<br />
-> **The idea:** decode, filter, and export traffic from the terminal.<br />
-> **The detail:** separate memory budgets for packet reassembly, statistics, and two-pass analysis.
-
-`Rust` · `libpcap`
+*In development* · `Rust` · `libpcap`
 
 ### [SnapTriage](https://github.com/chiranjeevi-max/SnapTriage)
 
-An inbox for developers and maintainers triaging issues across GitHub and GitLab.
-
-> 🧾 **behind the build**<br />
-> **The friction:** issues scattered across repos and providers.<br />
-> **The idea:** process them through one keyboard-driven inbox.<br />
-> **The detail:** a five-second undo for mistaken actions.
+A keyboard-driven inbox for triaging GitHub and GitLab issues, with five seconds to undo a mistaken action.
 
 `Next.js` · `React` · `TypeScript` · `Drizzle ORM`
 
-## 🍡 a few things I love
+<h2>
+  A little about me
+  <picture><img src="assets/about-rule.svg" width="44" height="5" alt="" /></picture>
+</h2>
 
+I like figuring out how things work, from systems code to AI products.\
 `Rust` · `Go` · `C++` · `Python`
 
-I like understanding how things work, from systems code to AI products.
+I have a soft spot for bike rides, old Telugu melodies, and fried chicken. Hot chocolate is my comfort drink. ♡
 
-A few small joys: bike rides, old Telugu melodies, and fried chicken. Hot chocolate is my comfort drink. ♡
+## Contributions
 
-## 🐍 snack break
+Each building is a day I contributed. Taller buildings mark busier days.
 
-Even the snake gets a little treat. Today’s menu: contribution squares.
-
-<!-- Refreshed by .github/workflows/snake.yml. Local SVGs work before the first scheduled run. -->
+<!-- Refreshed daily by .github/workflows/contribution-city.yml. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-snake.svg" />
-  <img src="assets/contribution-snake.svg" width="100%" alt="A pastel lavender snake winds through Chiranjeevi’s GitHub contribution calendar, nibbling mint-colored contribution squares." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-city-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-city.svg" />
+  <img src="assets/contribution-city.svg" width="100%" alt="Contribution City. A teal isometric skyline of Chiranjeevi’s GitHub activity over the last year." />
 </picture>
 
 <details>
-  <summary>🐾 psst… pet the café cat</summary>
+  <summary>psst… pet the cat ฅ^•ﻌ•^ฅ</summary>
 
   <br />
 
@@ -94,8 +81,8 @@ Even the snake gets a little treat. Today’s menu: contribution squares.
 
 </details>
 
-<br />
+## Let’s connect
 
 <p align="center">
-  <sub>come back soon ♡</sub>
+  <a href="https://github.com/chiranjeevi-max"><img src="assets/contact-github.svg" width="50%" alt="GitHub @chiranjeevi-max" /></a><a href="https://www.linkedin.com/in/chiranjeevi-u/"><img src="assets/contact-linkedin.svg" width="50%" alt="LinkedIn, Chiranjeevi Uddanti" /></a>
 </p>
