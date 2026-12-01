@@ -58,7 +58,7 @@ I have a soft spot for bike rides, old Telugu melodies, and fried chicken. Hot c
 
 Each building is a day I contributed. Taller buildings mark busier days.
 
-<!-- Refreshed daily by .github/workflows/contribution-city.yml. -->
+<!-- Refreshed every 12 hours by .github/workflows/contribution-city.yml. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-city-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/contribution-city.svg" />

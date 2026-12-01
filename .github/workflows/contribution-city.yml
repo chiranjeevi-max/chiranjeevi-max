@@ -2,8 +2,8 @@ name: Refresh Contribution City
 
 on:
   schedule:
-    # Daily at 00:23 UTC (05:53 IST). GitHub may delay scheduled runs.
-    - cron: "23 0 * * *"
+    # At 00:23 and 12:23 UTC (05:53 and 17:53 IST). GitHub may delay scheduled runs.
+    - cron: "23 0,12 * * *"
   workflow_dispatch:
   push:
     branches: [main]
