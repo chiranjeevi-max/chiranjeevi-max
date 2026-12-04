@@ -1,36 +1,65 @@
-<h1 align="center">
-  <img src="assets/neon-header.svg" width="100%" alt="hi, I’m Chiranjeevi Uddanti" />
-</h1>
-
 <p align="center">
-  <picture><img src="assets/intro-aviz.svg" width="280" height="38" alt="Right now" /></picture>
+  <img src="assets/cafe-twilight.webp" width="100%" alt="A cat at a laptop in localhost café, with a Kondapalli-style toy cart and Kalamkari-inspired cloth." />
 </p>
 
-<p align="center">
-  <strong>Senior Software Engineer at Aviz Networks</strong><br />
-  Working on <a href="https://sonicfoundation.dev/about/">SONiC</a> and <a href="https://aviznetworks.com/products/ai-factory">AI Factory infrastructure</a>.
-</p>
+<h1 align="center">hi, I’m Chiranjeevi Uddanti</h1>
+
+<p align="center"><sub>ฅ^•ﻌ•^ฅ</sub></p>
 
 <p align="center">
-  <picture><img src="assets/intro-product.svg" width="280" height="38" alt="What I care about" /></picture>
-</p>
-
-<p align="center">
-  <strong>AI product builder</strong> · Aspiring Product Manager<br />
+  <strong>AI product builder · aspiring Product Manager</strong><br />
   I want to build things that earn a place in someone’s day,<br />
-  with security and privacy in mind.<br />
-  <a href="#lets-connect">Connect ↓</a>
+  with security and privacy in mind.
+</p>
+
+<p align="center">
+  Senior Software Engineer at Aviz Networks<br />
+  Currently working on <a href="https://sonicfoundation.dev/about/">SONiC</a>, an open-source network OS,<br />
+  and <a href="https://aviznetworks.com/products/ai-factory">AI Factory infrastructure</a>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/chiranjeevi-max?tab=repositories">Browse repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/chiranjeevi-u/">LinkedIn</a>
 </p>
 
 ## Selected work
 
 ### [SlabBase](https://github.com/chiranjeevi-max/slabbase)
 
-A macOS database and form studio for linked records, custom forms, and printable reports. Each workspace is an ordinary SQLite file you can open outside the app.
+A macOS database and form studio. Filter a table as you type, edit a record and its linked rows side by side, and build custom forms and printable reports. Each workspace is an ordinary SQLite file you can open outside the app.
 
 *In development* · `Rust` · `SQLite` · `Tauri` · `React`
 
-![SlabBase’s Clients table beside a record inspector with linked projects.](assets/slabbase-table-inspector.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/slabbase-table-inspector-dark.png" />
+  <img src="assets/slabbase-table-inspector.png" alt="SlabBase’s redesigned workbench with the Clients table, a live filter, and linked projects in the record inspector." />
+</picture>
+
+### [YangForge](https://github.com/chiranjeevi-max/yangforge)
+
+A local workbench for SONiC configuration. Validate snapshots against YANG, see why a value failed, and preview changes in dependency order.
+
+`Rust` · `TypeScript`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/yangforge-validate-dark.webp" />
+  <img src="assets/yangforge-validate-light.webp" alt="YangForge’s Validate workbench shows an invalid Ethernet1 MTU, the allowed YANG range, and the failing line in the configuration snapshot." />
+</picture>
+
+### [SnapTriage](https://github.com/chiranjeevi-max/SnapTriage)
+
+A self-hosted, keyboard-driven inbox for GitHub and GitLab issues. Prioritize and reply from one queue, stage issue updates to send in a batch, and undo a triage action from the five-second toast.
+
+`Next.js` · `React` · `TypeScript` · `Drizzle ORM`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snaptriage-inbox.png" />
+  <img src="assets/snaptriage-inbox-light.png" alt="SnapTriage’s inbox with repository navigation, the issue queue, and a selected issue with its discussion and reply box." />
+</picture>
+
+*SnapTriage with sample issues.*
 
 ### [Packetfin](https://github.com/chiranjeevi-max/packetfin)
 
@@ -38,35 +67,27 @@ A command-line analyzer for untrusted packet captures with separate memory budge
 
 *In development* · `Rust` · `libpcap`
 
-### [SnapTriage](https://github.com/chiranjeevi-max/SnapTriage)
+## A little about me
 
-A keyboard-driven inbox for triaging GitHub and GitLab issues, with five seconds to undo a mistaken action.
-
-`Next.js` · `React` · `TypeScript` · `Drizzle ORM`
-
-<h2>
-  A little about me
-  <picture><img src="assets/about-rule.svg" width="44" height="5" alt="" /></picture>
-</h2>
-
-I like figuring out how things work, from systems code to AI products.\
 `Rust` · `Go` · `C++` · `Python`
 
-I have a soft spot for bike rides, old Telugu melodies, and fried chicken. Hot chocolate is my comfort drink. ♡
+I like understanding how things work, from systems code to AI products.
+
+A few small joys: bike rides, old Telugu melodies, and fried chicken. Hot chocolate is my comfort drink. ♡
 
 ## Contributions
 
-Each building is a day I contributed. Taller buildings mark busier days.
+Even the snake gets a little treat. Today’s menu: contribution squares.
 
-<!-- Refreshed every 12 hours by .github/workflows/contribution-city.yml. -->
+<!-- Refreshed every 12 hours by .github/workflows/snake.yml. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-city-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-city.svg" />
-  <img src="assets/contribution-city.svg" width="100%" alt="Contribution City. A teal isometric skyline of Chiranjeevi’s GitHub activity over the last year." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-snake.svg" />
+  <img src="assets/contribution-snake.svg" width="100%" alt="A pastel lavender snake winds through Chiranjeevi’s GitHub contribution calendar, nibbling mint-colored contribution squares." />
 </picture>
 
 <details>
-  <summary>psst… pet the cat ฅ^•ﻌ•^ฅ</summary>
+  <summary>🐾 psst… pet the café cat</summary>
 
   <br />
 
@@ -81,8 +102,8 @@ Each building is a day I contributed. Taller buildings mark busier days.
 
 </details>
 
-## Let’s connect
+<br />
 
 <p align="center">
-  <a href="https://github.com/chiranjeevi-max"><img src="assets/contact-github.svg" width="50%" alt="GitHub @chiranjeevi-max" /></a><a href="https://www.linkedin.com/in/chiranjeevi-u/"><img src="assets/contact-linkedin.svg" width="50%" alt="LinkedIn, Chiranjeevi Uddanti" /></a>
+  <sub>come back soon ♡</sub>
 </p>
